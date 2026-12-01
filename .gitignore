@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+/data/
+/weights/
+/runs/
+*.pt
+*.pth
+*.mat
+*.npz
